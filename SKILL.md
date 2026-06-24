@@ -165,6 +165,25 @@ README 风格参考 [remote-dev-skill](https://github.com/mantuoluozk/remote-dev
 1. 保存 README.md 到项目根目录
 2. 初始化 git（如果还没有）
 3. 提交并推送到 GitHub
+4. **必须推送到 main 分支（不是 master）**
+
+```bash
+# 正确的推送方式
+git init
+git add .
+git commit -m "feat: 项目描述"
+git branch -M main
+git remote add origin https://github.com/用户名/仓库名.git
+git push -u origin main
+```
+
+如果误推到 master，立即修正：
+
+```bash
+git branch -m master main
+git push -u origin main --force
+git push origin --delete master
+```
 
 ## 注意事项
 
@@ -173,3 +192,5 @@ README 风格参考 [remote-dev-skill](https://github.com/mantuoluozk/remote-dev
 - 保持格式统一
 - 不要添加不必要的内容
 - 确保链接正确
+- **项目结构必须是扁平的**（SKILL.md、README.md、LICENSE 在根目录，不要套 skills 文件夹）
+- **必须推送到 main 分支，不要推送到 master**
