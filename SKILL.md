@@ -42,8 +42,10 @@ README 风格参考 [remote-dev-skill](https://github.com/mantuoluozk/remote-dev
 | 工具 | 支持状态 |
 |------|---------|
 | [MiMo Code](https://github.com/XiaomiMiMo/MiMo-Code) | ✅ 完全支持 |
-| Claude Code | ✅ 完全支持 |
-| 其他工具 | ✅ 通用兼容 |
+| [Claude Code](https://github.com/anthropics/claude-code) | ✅ 完全支持 |
+| [Cursor](https://cursor.sh) | ✅ 完全支持 |
+| [OpenCode](https://github.com/anomalyco/opencode) | ✅ 完全支持 |
+| 其他 AI 编码工具 | ✅ 通用兼容 |
 
 ## 📦 前置条件
 
